@@ -24,5 +24,5 @@ Go to the **Releases** section to download CODE GENIUS AI.
 3. Start using CODE GENIUS AI!
 
 ## Developer
-Made by A&M&Y.
+CODE GENIUS AI by AYM Studio.
 :::
