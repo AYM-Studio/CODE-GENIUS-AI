@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CODE_GENIUS_AI.vcxproj" Id="ff8d811e-bd19-4f6a-a4d4-92eea9d61b73" />
+</Solution>

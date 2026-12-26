@@ -1,0 +1,8 @@
+
+{
+    "app_name": "CODE GENIUS AI",
+    "version": "1.0",
+    "default_language": "C++",
+    "theme": "dark",
+    "ai_enabled": true
+}
