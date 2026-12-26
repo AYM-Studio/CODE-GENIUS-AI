@@ -24,4 +24,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: CODE-GENIUS-AI-Windows
-          path: CODE_GENIUS_AI/x64/Release/*.exe
+          path: x64/Release/*.exe
+          if-no-files-found: error
